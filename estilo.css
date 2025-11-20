@@ -1,0 +1,190 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 :root \{\
+    --primary-color: #007bff;\
+    --secondary-color: #6c757d;\
+    --success-color: #28a745;\
+    --danger-color: #dc3545;\
+    --light-bg: #f8f9fa;\
+    --dark-text: #343a40;\
+    --white: #ffffff;\
+\}\
+\
+/* Estilos Generales */\
+body \{\
+    font-family: 'Arial', sans-serif;\
+    background-color: var(--light-bg);\
+    color: var(--dark-text);\
+    margin: 0;\
+    padding: 20px;\
+    display: flex;\
+    justify-content: center;\
+    align-items: flex-start; /* Alineaci\'f3n arriba para mejor visualizaci\'f3n en m\'f3vil */\
+    min-height: 100vh;\
+\}\
+\
+.container \{\
+    background-color: var(--white);\
+    padding: 30px;\
+    border-radius: 10px;\
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);\
+    width: 100%;\
+    max-width: 700px;\
+    text-align: center;\
+    margin-top: 20px;\
+\}\
+\
+h1 \{\
+    color: var(--primary-color);\
+    margin-bottom: 25px;\
+    font-size: 1.8em;\
+\}\
+\
+/* Tablero de Puntuaci\'f3n */\
+.score-board \{\
+    display: flex;\
+    justify-content: space-around;\
+    padding: 15px;\
+    margin-bottom: 25px;\
+    border: 1px solid var(--secondary-color);\
+    border-radius: 8px;\
+    background-color: #e9ecef;\
+\}\
+\
+.score-board p \{\
+    margin: 0;\
+    font-weight: bold;\
+    font-size: 1.1em;\
+\}\
+\
+#correct-count \{\
+    color: var(--success-color);\
+\}\
+\
+#incorrect-count \{\
+    color: var(--danger-color);\
+\}\
+\
+/* Caja de Preguntas */\
+.quiz-box \{\
+    padding: 20px;\
+    border: 2px solid var(--primary-color);\
+    border-radius: 8px;\
+    text-align: left;\
+\}\
+\
+#question-text \{\
+    font-size: 1.4em;\
+    margin-bottom: 20px;\
+    font-weight: 600;\
+    color: var(--dark-text);\
+\}\
+\
+/* Contenedor y Botones de Respuestas (RESPONSIVO) */\
+.answers-container \{\
+    display: grid;\
+    /* 2 columnas en pantallas grandes/medianas */\
+    grid-template-columns: repeat(2, 1fr); \
+    gap: 15px;\
+\}\
+\
+.answer-btn \{\
+    width: 100%;\
+    padding: 15px 10px;\
+    background-color: var(--primary-color);\
+    color: var(--white);\
+    border: none;\
+    border-radius: 5px;\
+    font-size: 1em;\
+    cursor: pointer;\
+    transition: background-color 0.3s, transform 0.1s;\
+\}\
+\
+.answer-btn:hover:not(:disabled) \{\
+    background-color: #0056b3;\
+    transform: translateY(-2px);\
+\}\
+\
+.answer-btn:disabled \{\
+    cursor: default;\
+\}\
+\
+/* Clases de Feedback (Deshabilitar y Colores) */\
+.answer-btn.correct \{\
+    background-color: var(--success-color) !important;\
+    border: 2px solid #1e7e34;\
+    color: var(--white);\
+    font-weight: bold;\
+\}\
+\
+.answer-btn.incorrect \{\
+    background-color: var(--danger-color) !important;\
+    border: 2px solid #bd2130;\
+    color: var(--white);\
+    font-weight: bold;\
+\}\
+\
+/* Bot\'f3n Siguiente/Reiniciar */\
+.next-btn \{\
+    display: block;\
+    width: 100%;\
+    padding: 12px;\
+    margin-top: 20px;\
+    background-color: var(--success-color);\
+    color: var(--white);\
+    border: none;\
+    border-radius: 5px;\
+    font-size: 1.1em;\
+    cursor: pointer;\
+    transition: background-color 0.3s;\
+\}\
+\
+.next-btn:hover \{\
+    background-color: #1e7e34;\
+\}\
+\
+/* Caja de Resultados */\
+.results-box \{\
+    padding: 30px;\
+    background-color: var(--white);\
+    border: 3px solid var(--primary-color);\
+    border-radius: 10px;\
+    margin-top: 20px;\
+\}\
+\
+.results-box h2 \{\
+    color: var(--primary-color);\
+\}\
+\
+.final-score \{\
+    font-size: 1.2em;\
+    font-weight: bold;\
+    margin: 10px 0;\
+\}\
+\
+/* Media Query para Responsividad (M\'f3vil) */\
+@media (max-width: 600px) \{\
+    .container \{\
+        padding: 15px;\
+        margin-top: 10px;\
+    \}\
+\
+    h1 \{\
+        font-size: 1.5em;\
+    \}\
+\
+    .answers-container \{\
+        /* 1 columna en pantallas muy peque\'f1as */\
+        grid-template-columns: 1fr; \
+    \}\
+\
+    .answer-btn \{\
+        font-size: 0.9em;\
+        padding: 12px 8px;\
+    \}\
+\}}
